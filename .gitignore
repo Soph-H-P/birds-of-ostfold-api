@@ -1,0 +1,24 @@
+############################
+# Node / Strapi
+############################
+node_modules/
+.tmp/
+.cache/
+build/
+dist/
+.strapi-updater.json
+.strapi/
+
+############################
+# Secrets
+############################
+.env
+.env.local
+.env.production
+
+############################
+# Misc
+############################
+*.log
+.DS_Store
+exports/

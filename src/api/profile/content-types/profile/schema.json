@@ -1,0 +1,28 @@
+{
+  "kind": "collectionType",
+  "collectionName": "profiles",
+  "info": {
+    "singularName": "profile",
+    "pluralName": "profiles",
+    "displayName": "Profile",
+    "description": "Public profile linked to a registered user"
+  },
+  "options": { "draftAndPublish": false },
+  "pluginOptions": {},
+  "attributes": {
+    "username": { "type": "string" },
+    "userRole": { "type": "string", "default": "member" },
+    "userId": { "type": "string" },
+    "user": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "plugin::users-permissions.user", "inversedBy": "profile"
+    },
+    "sightings": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::sighting.sighting",
+      "mappedBy": "profile"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "kind": "collectionType",
+  "collectionName": "events",
+  "info": {
+    "singularName": "event",
+    "pluralName": "events",
+    "displayName": "Event",
+    "description": "A birding event in the local area"
+  },
+  "options": { "draftAndPublish": false },
+  "pluginOptions": {},
+  "attributes": {
+    "eventTitle": { "type": "string", "required": true },
+    "date": { "type": "datetime" },
+    "location": { "type": "string" },
+    "participants": { "type": "string" }
+  }
+}

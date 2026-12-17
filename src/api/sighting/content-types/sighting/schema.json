@@ -1,0 +1,32 @@
+{
+  "kind": "collectionType",
+  "collectionName": "sightings",
+  "info": {
+    "singularName": "sighting",
+    "pluralName": "sightings",
+    "displayName": "Sighting",
+    "description": "A bird sighting logged by a user"
+  },
+  "options": { "draftAndPublish": false },
+  "pluginOptions": {},
+  "attributes": {
+    "species": { "type": "string", "required": true },
+    "date": { "type": "datetime" },
+    "description": { "type": "text" },
+    "lat": { "type": "float" },
+    "lng": { "type": "float" },
+    "nearestLocation": { "type": "string" },
+    "username": { "type": "string" },
+    "userId": { "type": "string" },
+    "profileId": { "type": "string" },
+    "public": { "type": "boolean", "default": true },
+    "varified": { "type": "boolean", "default": false },
+    "photos": { "type": "media", "multiple": true, "allowedTypes": ["images"] },
+    "profile": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::profile.profile",
+      "inversedBy": "sightings"
+    }
+  }
+}
